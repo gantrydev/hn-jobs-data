@@ -1,68 +1,68 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-10-31T20:23:31.948Z",
-  "total_jobs": 60,
+  "generated_at": "2026-11-28T17:56:55.324Z",
+  "total_jobs": 34,
   "k": 10,
   "clusters": [
     {
       "id": 0,
-      "label": "React / PostgreSQL / AWS",
+      "label": "React / AWS / PostgreSQL",
       "top_techs": [
         "React",
-        "PostgreSQL",
-        "AWS"
+        "AWS",
+        "PostgreSQL"
       ],
       "top_roles": [
         "Full Stack Engineer",
-        "Software Engineer",
-        "Senior Software Engineer"
+        "Senior Software Engineer",
+        "Software Engineer"
       ],
-      "size": 37,
-      "pct": 14.1,
-      "avg_salary_mentioned": 59,
-      "salary_sample_size": 22,
+      "size": 23,
+      "pct": 9.7,
+      "avg_salary_mentioned": 61,
+      "salary_sample_size": 14,
       "salary_ranges": [
         {
           "band": "<$100k",
-          "count": 2,
-          "pct": 9.1
+          "count": 4,
+          "pct": 28.6
         },
         {
           "band": "$100k-$150k",
-          "count": 7,
-          "pct": 31.8
+          "count": 3,
+          "pct": 21.4
         },
         {
           "band": "$150k-$200k",
-          "count": 6,
-          "pct": 27.3
+          "count": 3,
+          "pct": 21.4
         },
         {
           "band": "$200k+",
-          "count": 7,
-          "pct": 31.8
+          "count": 4,
+          "pct": 28.6
         }
       ],
-      "avg_remote_pct": 51,
-      "avg_ai_ml_pct": 73
+      "avg_remote_pct": 52,
+      "avg_ai_ml_pct": 78
     },
     {
       "id": 1,
-      "label": "Kubernetes / Terraform / Docker",
+      "label": "Kubernetes / Terraform / MCP",
       "top_techs": [
         "Kubernetes",
         "Terraform",
-        "Docker"
+        "MCP"
       ],
       "top_roles": [
         "DevOps / SRE",
-        "Backend Engineer",
-        "Full Stack Engineer"
+        "Software Engineer",
+        "Senior Software Engineer"
       ],
-      "size": 15,
-      "pct": 5.7,
-      "avg_salary_mentioned": 33,
-      "salary_sample_size": 5,
+      "size": 8,
+      "pct": 3.4,
+      "avg_salary_mentioned": 38,
+      "salary_sample_size": 3,
       "salary_ranges": [
         {
           "band": "<$100k",
@@ -71,50 +71,51 @@
         },
         {
           "band": "$100k-$150k",
-          "count": 2,
-          "pct": 40
+          "count": 0,
+          "pct": 0
         },
         {
           "band": "$150k-$200k",
-          "count": 1,
-          "pct": 20
+          "count": 0,
+          "pct": 0
         },
         {
           "band": "$200k+",
-          "count": 2,
-          "pct": 40
+          "count": 3,
+          "pct": 100
         }
       ],
-      "avg_remote_pct": 47,
-      "avg_ai_ml_pct": 60
+      "avg_remote_pct": 25,
+      "avg_ai_ml_pct": 88
     },
     {
       "id": 2,
-      "label": "iOS / SwiftUI / Android",
+      "label": "GitHub Actions / Grafana / CUDA",
       "top_techs": [
-        "iOS",
-        "SwiftUI",
-        "Android"
+        "GitHub Actions",
+        "Grafana",
+        "CUDA",
+        "OpenTelemetry",
+        "Prometheus",
+        "Ray"
       ],
       "top_roles": [
-        "Mobile Engineer",
-        "Senior Software Engineer",
-        "Engineering Manager"
+        "DevOps / SRE"
       ],
-      "size": 8,
-      "pct": 3,
-      "avg_salary_mentioned": 13,
-      "salary_sample_size": 1,
+      "size": 4,
+      "pct": 1.7,
+      "avg_salary_mentioned": 50,
+      "salary_sample_size": 2,
       "salary_ranges": [
         {
           "band": "<$100k",
           "count": 1,
-          "pct": 100
+          "pct": 50
         },
         {
           "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 50
         },
         {
           "band": "$150k-$200k",
@@ -127,105 +128,22 @@
           "pct": 0
         }
       ],
-      "avg_remote_pct": 88,
-      "avg_ai_ml_pct": 38
+      "avg_remote_pct": 50,
+      "avg_ai_ml_pct": 75
     },
     {
       "id": 3,
-      "label": "Cursor / Claude Code / Redis",
+      "label": "GCP / FastAPI",
       "top_techs": [
-        "Cursor",
-        "Claude Code",
-        "Redis"
-      ],
-      "top_roles": [
-        "Software Engineer",
-        "AI Engineer",
-        "Senior Software Engineer"
-      ],
-      "size": 5,
-      "pct": 1.9,
-      "avg_salary_mentioned": 60,
-      "salary_sample_size": 3,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 1,
-          "pct": 33.3
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 1,
-          "pct": 33.3
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 1,
-          "pct": 33.3
-        },
-        {
-          "band": "$200k+",
-          "count": 0,
-          "pct": 0
-        }
-      ],
-      "avg_remote_pct": 40,
-      "avg_ai_ml_pct": 80
-    },
-    {
-      "id": 4,
-      "label": "SQL / CSS",
-      "top_techs": [
-        "SQL",
-        "CSS"
+        "GCP",
+        "FastAPI"
       ],
       "top_roles": [
         "Full Stack Engineer",
-        "AI Engineer"
-      ],
-      "size": 4,
-      "pct": 1.5,
-      "avg_salary_mentioned": 75,
-      "salary_sample_size": 3,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 2,
-          "pct": 66.7
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 1,
-          "pct": 33.3
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
-          "count": 0,
-          "pct": 0
-        }
-      ],
-      "avg_remote_pct": 100,
-      "avg_ai_ml_pct": 100
-    },
-    {
-      "id": 5,
-      "label": "OpenTelemetry / AWS ECS / OpenTofu",
-      "top_techs": [
-        "OpenTelemetry",
-        "AWS ECS",
-        "OpenTofu"
-      ],
-      "top_roles": [
-        "Backend Engineer",
-        "DevOps / SRE"
+        "ML Engineer"
       ],
       "size": 3,
-      "pct": 1.1,
+      "pct": 1.3,
       "avg_salary_mentioned": 67,
       "salary_sample_size": 2,
       "salary_ranges": [
@@ -250,19 +168,99 @@
           "pct": 100
         }
       ],
-      "avg_remote_pct": 33,
-      "avg_ai_ml_pct": 33
+      "avg_remote_pct": 0,
+      "avg_ai_ml_pct": 100
     },
     {
-      "id": 6,
-      "label": "Next.js / Expo",
+      "id": 4,
+      "label": "Next.js / Node.js",
       "top_techs": [
         "Next.js",
-        "Expo"
+        "Node.js"
       ],
       "top_roles": [
         "Senior Software Engineer",
-        "Other"
+        "Full Stack Engineer"
+      ],
+      "size": 3,
+      "pct": 1.3,
+      "avg_salary_mentioned": 67,
+      "salary_sample_size": 2,
+      "salary_ranges": [
+        {
+          "band": "<$100k",
+          "count": 2,
+          "pct": 100
+        },
+        {
+          "band": "$100k-$150k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$150k-$200k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$200k+",
+          "count": 0,
+          "pct": 0
+        }
+      ],
+      "avg_remote_pct": 67,
+      "avg_ai_ml_pct": 67
+    },
+    {
+      "id": 5,
+      "label": "iOS / SwiftUI",
+      "top_techs": [
+        "iOS",
+        "SwiftUI"
+      ],
+      "top_roles": [
+        "Mobile Engineer",
+        "Senior Software Engineer"
+      ],
+      "size": 3,
+      "pct": 1.3,
+      "avg_salary_mentioned": 0,
+      "salary_sample_size": 0,
+      "salary_ranges": [
+        {
+          "band": "<$100k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$100k-$150k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$150k-$200k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$200k+",
+          "count": 0,
+          "pct": 0
+        }
+      ],
+      "avg_remote_pct": 0,
+      "avg_ai_ml_pct": 67
+    },
+    {
+      "id": 6,
+      "label": "Docker / Azure",
+      "top_techs": [
+        "Docker",
+        "Azure"
+      ],
+      "top_roles": [
+        "Data Engineer",
+        "DevOps / SRE"
       ],
       "size": 2,
       "pct": 0.8,
@@ -295,14 +293,54 @@
     },
     {
       "id": 7,
-      "label": "Linux / Kafka",
+      "label": "PyTorch / Git",
       "top_techs": [
-        "Linux",
-        "Kafka"
+        "PyTorch",
+        "Git"
       ],
       "top_roles": [
-        "Full Stack Engineer",
-        "DevOps / SRE"
+        "ML Engineer",
+        "AI Engineer"
+      ],
+      "size": 2,
+      "pct": 0.8,
+      "avg_salary_mentioned": 50,
+      "salary_sample_size": 1,
+      "salary_ranges": [
+        {
+          "band": "<$100k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$100k-$150k",
+          "count": 1,
+          "pct": 100
+        },
+        {
+          "band": "$150k-$200k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$200k+",
+          "count": 0,
+          "pct": 0
+        }
+      ],
+      "avg_remote_pct": 0,
+      "avg_ai_ml_pct": 100
+    },
+    {
+      "id": 8,
+      "label": "SQL / Snowflake",
+      "top_techs": [
+        "SQL",
+        "Snowflake"
+      ],
+      "top_roles": [
+        "Data Engineer",
+        "Senior Software Engineer"
       ],
       "size": 2,
       "pct": 0.8,
@@ -331,69 +369,28 @@
         }
       ],
       "avg_remote_pct": 50,
-      "avg_ai_ml_pct": 0
-    },
-    {
-      "id": 8,
-      "label": "GitHub Actions / S3",
-      "top_techs": [
-        "GitHub Actions",
-        "S3"
-      ],
-      "top_roles": [
-        "Backend Engineer",
-        "Senior Software Engineer"
-      ],
-      "size": 2,
-      "pct": 0.8,
-      "avg_salary_mentioned": 50,
-      "salary_sample_size": 1,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "avg_remote_pct": 50,
-      "avg_ai_ml_pct": 50
+      "avg_ai_ml_pct": 100
     },
     {
       "id": 9,
-      "label": "Angular / AWS Fargate / Pulumi",
+      "label": "React Native / GraphQL",
       "top_techs": [
-        "Angular",
-        "AWS Fargate",
-        "Pulumi"
+        "React Native",
+        "GraphQL"
       ],
       "top_roles": [
-        "Backend Engineer",
-        "DevOps / SRE"
+        "Staff Engineer",
+        "AI Engineer"
       ],
       "size": 2,
       "pct": 0.8,
-      "avg_salary_mentioned": 50,
-      "salary_sample_size": 1,
+      "avg_salary_mentioned": 100,
+      "salary_sample_size": 2,
       "salary_ranges": [
         {
           "band": "<$100k",
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 50
         },
         {
           "band": "$100k-$150k",
@@ -408,11 +405,11 @@
         {
           "band": "$200k+",
           "count": 1,
-          "pct": 100
+          "pct": 50
         }
       ],
-      "avg_remote_pct": 0,
-      "avg_ai_ml_pct": 50
+      "avg_remote_pct": 100,
+      "avg_ai_ml_pct": 100
     }
   ]
 }

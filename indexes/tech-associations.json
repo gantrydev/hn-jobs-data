@@ -1,31 +1,43 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-10-31T20:23:31.949Z",
-  "total_jobs": 107,
+  "generated_at": "2026-11-28T17:56:55.329Z",
+  "total_jobs": 80,
   "rules": [
     {
       "antecedent": [
-        "UIKit"
+        "GitHub Actions"
       ],
       "consequent": [
-        "SwiftUI"
+        "Grafana"
       ],
-      "support": 0.037,
+      "support": 0.05,
       "confidence": 1,
-      "lift": 17.83,
+      "lift": 20,
       "count": 4
     },
     {
       "antecedent": [
-        "Claude Code"
+        "Prometheus"
       ],
       "consequent": [
-        "Cursor"
+        "GitHub Actions"
       ],
-      "support": 0.047,
-      "confidence": 0.833,
-      "lift": 12.74,
-      "count": 5
+      "support": 0.038,
+      "confidence": 1,
+      "lift": 20,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "Prometheus"
+      ],
+      "consequent": [
+        "Grafana"
+      ],
+      "support": 0.038,
+      "confidence": 1,
+      "lift": 20,
+      "count": 3
     },
     {
       "antecedent": [
@@ -34,106 +46,82 @@
       "consequent": [
         "iOS"
       ],
-      "support": 0.037,
-      "confidence": 0.667,
-      "lift": 11.89,
-      "count": 4
+      "support": 0.038,
+      "confidence": 1,
+      "lift": 16,
+      "count": 3
     },
     {
       "antecedent": [
-        "CSS"
-      ],
-      "consequent": [
-        "SQL"
-      ],
-      "support": 0.037,
-      "confidence": 0.8,
-      "lift": 6.11,
-      "count": 4
-    },
-    {
-      "antecedent": [
-        "Docker"
+        "OpenTelemetry"
       ],
       "consequent": [
         "Terraform"
       ],
-      "support": 0.047,
-      "confidence": 0.625,
-      "lift": 4.46,
-      "count": 5
-    },
-    {
-      "antecedent": [
-        "Docker"
-      ],
-      "consequent": [
-        "AWS"
-      ],
-      "support": 0.056,
-      "confidence": 0.75,
-      "lift": 3.34,
-      "count": 6
+      "support": 0.038,
+      "confidence": 1,
+      "lift": 6.67,
+      "count": 3
     },
     {
       "antecedent": [
         "Azure"
       ],
       "consequent": [
-        "Kubernetes"
+        "GCP"
       ],
-      "support": 0.037,
-      "confidence": 0.667,
-      "lift": 2.74,
-      "count": 4
+      "support": 0.038,
+      "confidence": 0.75,
+      "lift": 5,
+      "count": 3
     },
     {
       "antecedent": [
-        "Terraform"
+        "Prometheus"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "support": 0.038,
+      "confidence": 1,
+      "lift": 4.21,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "OpenTelemetry"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "support": 0.038,
+      "confidence": 1,
+      "lift": 4.21,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "Prometheus"
       ],
       "consequent": [
         "AWS"
       ],
-      "support": 0.084,
-      "confidence": 0.6,
-      "lift": 2.68,
-      "count": 9
-    },
-    {
-      "antecedent": [
-        "Docker"
-      ],
-      "consequent": [
-        "Kubernetes"
-      ],
-      "support": 0.047,
-      "confidence": 0.625,
-      "lift": 2.57,
-      "count": 5
-    },
-    {
-      "antecedent": [
-        "Terraform"
-      ],
-      "consequent": [
-        "Kubernetes"
-      ],
-      "support": 0.084,
-      "confidence": 0.6,
-      "lift": 2.47,
-      "count": 9
+      "support": 0.038,
+      "confidence": 1,
+      "lift": 3.33,
+      "count": 3
     },
     {
       "antecedent": [
         "FastAPI"
       ],
       "consequent": [
-        "PostgreSQL"
+        "GCP"
       ],
-      "support": 0.065,
-      "confidence": 1,
-      "lift": 2.33,
-      "count": 7
+      "support": 0.038,
+      "confidence": 0.5,
+      "lift": 3.33,
+      "count": 3
     },
     {
       "antecedent": [
@@ -142,9 +130,117 @@
       "consequent": [
         "PostgreSQL"
       ],
-      "support": 0.037,
+      "support": 0.05,
       "confidence": 1,
-      "lift": 2.33,
+      "lift": 3.2,
+      "count": 4
+    },
+    {
+      "antecedent": [
+        "GitHub Actions"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "support": 0.038,
+      "confidence": 0.75,
+      "lift": 3.16,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "Grafana"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "support": 0.038,
+      "confidence": 0.75,
+      "lift": 3.16,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "MCP"
+      ],
+      "consequent": [
+        "Terraform"
+      ],
+      "support": 0.038,
+      "confidence": 0.429,
+      "lift": 2.86,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "GitHub Actions"
+      ],
+      "consequent": [
+        "AWS"
+      ],
+      "support": 0.038,
+      "confidence": 0.75,
+      "lift": 2.5,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "Grafana"
+      ],
+      "consequent": [
+        "AWS"
+      ],
+      "support": 0.038,
+      "confidence": 0.75,
+      "lift": 2.5,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "Terraform"
+      ],
+      "consequent": [
+        "AWS"
+      ],
+      "support": 0.113,
+      "confidence": 0.75,
+      "lift": 2.5,
+      "count": 9
+    },
+    {
+      "antecedent": [
+        "Azure"
+      ],
+      "consequent": [
+        "AWS"
+      ],
+      "support": 0.038,
+      "confidence": 0.75,
+      "lift": 2.5,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "Terraform"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "support": 0.088,
+      "confidence": 0.583,
+      "lift": 2.46,
+      "count": 7
+    },
+    {
+      "antecedent": [
+        "MCP"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "support": 0.05,
+      "confidence": 0.571,
+      "lift": 2.41,
       "count": 4
     },
     {
@@ -154,10 +250,106 @@
       "consequent": [
         "React"
       ],
-      "support": 0.047,
+      "support": 0.075,
       "confidence": 1,
-      "lift": 2.18,
+      "lift": 2.29,
+      "count": 6
+    },
+    {
+      "antecedent": [
+        "GraphQL"
+      ],
+      "consequent": [
+        "React"
+      ],
+      "support": 0.063,
+      "confidence": 1,
+      "lift": 2.29,
       "count": 5
+    },
+    {
+      "antecedent": [
+        "GCP"
+      ],
+      "consequent": [
+        "Terraform"
+      ],
+      "support": 0.05,
+      "confidence": 0.333,
+      "lift": 2.22,
+      "count": 4
+    },
+    {
+      "antecedent": [
+        "React Native"
+      ],
+      "consequent": [
+        "PostgreSQL"
+      ],
+      "support": 0.05,
+      "confidence": 0.667,
+      "lift": 2.13,
+      "count": 4
+    },
+    {
+      "antecedent": [
+        "FastAPI"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "support": 0.038,
+      "confidence": 0.5,
+      "lift": 2.11,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "Node.js"
+      ],
+      "consequent": [
+        "React"
+      ],
+      "support": 0.1,
+      "confidence": 0.889,
+      "lift": 2.03,
+      "count": 8
+    },
+    {
+      "antecedent": [
+        "iOS"
+      ],
+      "consequent": [
+        "AWS"
+      ],
+      "support": 0.038,
+      "confidence": 0.6,
+      "lift": 2,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "GCP"
+      ],
+      "consequent": [
+        "AWS"
+      ],
+      "support": 0.088,
+      "confidence": 0.583,
+      "lift": 1.94,
+      "count": 7
+    },
+    {
+      "antecedent": [
+        "Rails"
+      ],
+      "consequent": [
+        "PostgreSQL"
+      ],
+      "support": 0.038,
+      "confidence": 0.6,
+      "lift": 1.92,
+      "count": 3
     },
     {
       "antecedent": [
@@ -166,45 +358,45 @@
       "consequent": [
         "React"
       ],
-      "support": 0.056,
-      "confidence": 0.857,
-      "lift": 1.87,
-      "count": 6
+      "support": 0.063,
+      "confidence": 0.833,
+      "lift": 1.9,
+      "count": 5
     },
     {
       "antecedent": [
-        "Playwright"
+        "Django"
+      ],
+      "consequent": [
+        "React"
+      ],
+      "support": 0.05,
+      "confidence": 0.8,
+      "lift": 1.83,
+      "count": 4
+    },
+    {
+      "antecedent": [
+        "Next.js"
       ],
       "consequent": [
         "PostgreSQL"
       ],
-      "support": 0.037,
-      "confidence": 0.8,
-      "lift": 1.86,
-      "count": 4
+      "support": 0.063,
+      "confidence": 0.5,
+      "lift": 1.6,
+      "count": 5
     },
     {
       "antecedent": [
-        "CSS"
+        "Docker"
       ],
       "consequent": [
-        "React"
+        "AWS"
       ],
-      "support": 0.037,
-      "confidence": 0.8,
-      "lift": 1.75,
-      "count": 4
-    },
-    {
-      "antecedent": [
-        "Tailwind CSS"
-      ],
-      "consequent": [
-        "React"
-      ],
-      "support": 0.037,
-      "confidence": 0.8,
-      "lift": 1.75,
+      "support": 0.05,
+      "confidence": 0.444,
+      "lift": 1.48,
       "count": 4
     },
     {
@@ -214,94 +406,22 @@
       "consequent": [
         "PostgreSQL"
       ],
-      "support": 0.056,
-      "confidence": 0.75,
-      "lift": 1.74,
-      "count": 6
-    },
-    {
-      "antecedent": [
-        "Node.js"
-      ],
-      "consequent": [
-        "AWS"
-      ],
-      "support": 0.047,
-      "confidence": 0.357,
-      "lift": 1.59,
-      "count": 5
-    },
-    {
-      "antecedent": [
-        "AWS"
-      ],
-      "consequent": [
-        "PostgreSQL"
-      ],
-      "support": 0.15,
-      "confidence": 0.667,
-      "lift": 1.55,
-      "count": 16
-    },
-    {
-      "antecedent": [
-        "Node.js"
-      ],
-      "consequent": [
-        "Kubernetes"
-      ],
-      "support": 0.047,
-      "confidence": 0.357,
-      "lift": 1.47,
-      "count": 5
+      "support": 0.05,
+      "confidence": 0.444,
+      "lift": 1.42,
+      "count": 4
     },
     {
       "antecedent": [
         "GCP"
       ],
       "consequent": [
-        "React"
+        "Kubernetes"
       ],
-      "support": 0.056,
-      "confidence": 0.667,
-      "lift": 1.46,
-      "count": 6
-    },
-    {
-      "antecedent": [
-        "Terraform"
-      ],
-      "consequent": [
-        "PostgreSQL"
-      ],
-      "support": 0.084,
-      "confidence": 0.6,
+      "support": 0.05,
+      "confidence": 0.333,
       "lift": 1.4,
-      "count": 9
-    },
-    {
-      "antecedent": [
-        "PostgreSQL"
-      ],
-      "consequent": [
-        "React"
-      ],
-      "support": 0.262,
-      "confidence": 0.609,
-      "lift": 1.33,
-      "count": 28
-    },
-    {
-      "antecedent": [
-        "Node.js"
-      ],
-      "consequent": [
-        "PostgreSQL"
-      ],
-      "support": 0.075,
-      "confidence": 0.571,
-      "lift": 1.33,
-      "count": 8
+      "count": 4
     },
     {
       "antecedent": [
@@ -310,34 +430,58 @@
       "consequent": [
         "PostgreSQL"
       ],
-      "support": 0.075,
-      "confidence": 0.571,
-      "lift": 1.33,
-      "count": 8
+      "support": 0.038,
+      "confidence": 0.429,
+      "lift": 1.37,
+      "count": 3
     },
     {
       "antecedent": [
-        "Cursor"
-      ],
-      "consequent": [
-        "PostgreSQL"
-      ],
-      "support": 0.037,
-      "confidence": 0.571,
-      "lift": 1.33,
-      "count": 4
-    },
-    {
-      "antecedent": [
-        "Node.js"
+        "Rails"
       ],
       "consequent": [
         "React"
       ],
-      "support": 0.075,
-      "confidence": 0.571,
-      "lift": 1.25,
-      "count": 8
+      "support": 0.038,
+      "confidence": 0.6,
+      "lift": 1.37,
+      "count": 3
+    },
+    {
+      "antecedent": [
+        "GCP"
+      ],
+      "consequent": [
+        "PostgreSQL"
+      ],
+      "support": 0.063,
+      "confidence": 0.417,
+      "lift": 1.33,
+      "count": 5
+    },
+    {
+      "antecedent": [
+        "AWS"
+      ],
+      "consequent": [
+        "PostgreSQL"
+      ],
+      "support": 0.125,
+      "confidence": 0.417,
+      "lift": 1.33,
+      "count": 10
+    },
+    {
+      "antecedent": [
+        "Kubernetes"
+      ],
+      "consequent": [
+        "AWS"
+      ],
+      "support": 0.088,
+      "confidence": 0.368,
+      "lift": 1.23,
+      "count": 7
     }
   ]
 }

@@ -210,6 +210,27 @@
       "remote_pct": 44.5,
       "salary_mentioned_pct": 36.5,
       "ai_ml_mentioned_pct": 64.3
+    },
+    {
+      "date": "2026-11-28",
+      "job_count": 237,
+      "top_techs": [
+        "React",
+        "AWS",
+        "PostgreSQL",
+        "Kubernetes",
+        "Linux"
+      ],
+      "top_roles": [
+        "Other",
+        "Software Engineer",
+        "Full Stack Engineer",
+        "Senior Software Engineer",
+        "AI Engineer"
+      ],
+      "remote_pct": 43,
+      "salary_mentioned_pct": 41.8,
+      "ai_ml_mentioned_pct": 66.7
     }
   ]
 }

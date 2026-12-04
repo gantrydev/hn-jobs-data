@@ -1,195 +1,100 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T17:56:55.338Z",
+  "generated_at": "2026-12-04T07:03:57.037Z",
   "top_pairs": [
     {
       "tech": "PostgreSQL",
       "with": "React",
-      "count": 521,
-      "jaccard": 0.321
+      "count": 538,
+      "jaccard": 0.324
     },
     {
       "tech": "AWS",
       "with": "PostgreSQL",
-      "count": 371,
+      "count": 380,
       "jaccard": 0.266
     },
     {
       "tech": "AWS",
       "with": "React",
-      "count": 366,
-      "jaccard": 0.231
+      "count": 374,
+      "jaccard": 0.23
     },
     {
       "tech": "Node.js",
       "with": "React",
-      "count": 304,
-      "jaccard": 0.232
+      "count": 311,
+      "jaccard": 0.231
     },
     {
       "tech": "Next.js",
       "with": "React",
-      "count": 236,
-      "jaccard": 0.186
+      "count": 246,
+      "jaccard": 0.189
     },
     {
       "tech": "Kubernetes",
+      "with": "PostgreSQL",
+      "count": 224,
+      "jaccard": 0.175
+    },
+    {
+      "tech": "Node.js",
       "with": "PostgreSQL",
       "count": 217,
       "jaccard": 0.173
     },
     {
-      "tech": "Node.js",
-      "with": "PostgreSQL",
-      "count": 212,
-      "jaccard": 0.174
-    },
-    {
       "tech": "AWS",
       "with": "Terraform",
-      "count": 206,
-      "jaccard": 0.232
+      "count": 212,
+      "jaccard": 0.233
     },
     {
       "tech": "AWS",
       "with": "Kubernetes",
-      "count": 204,
-      "jaccard": 0.191
+      "count": 210,
+      "jaccard": 0.192
     },
     {
       "tech": "Next.js",
       "with": "PostgreSQL",
-      "count": 184,
-      "jaccard": 0.162
+      "count": 191,
+      "jaccard": 0.163
     }
   ],
   "clusters": [
     {
-      "label": "React / AWS / PostgreSQL",
+      "label": "React / PostgreSQL / AWS",
       "top_techs": [
         "React",
+        "PostgreSQL",
         "AWS",
-        "PostgreSQL"
-      ],
-      "pct": 9.7,
-      "salary_sample_size": 14,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 4,
-          "pct": 28.6
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 3,
-          "pct": 21.4
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 3,
-          "pct": 21.4
-        },
-        {
-          "band": "$200k+",
-          "count": 4,
-          "pct": 28.6
-        }
-      ]
-    },
-    {
-      "label": "Kubernetes / Terraform / MCP",
-      "top_techs": [
         "Kubernetes",
-        "Terraform",
-        "MCP"
+        "GCP"
       ],
-      "pct": 3.4,
-      "salary_sample_size": 3,
+      "pct": 15.2,
+      "salary_sample_size": 12,
       "salary_ranges": [
         {
           "band": "<$100k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
-          "count": 3,
-          "pct": 100
-        }
-      ]
-    },
-    {
-      "label": "GitHub Actions / Grafana / CUDA",
-      "top_techs": [
-        "GitHub Actions",
-        "Grafana",
-        "CUDA",
-        "OpenTelemetry",
-        "Prometheus"
-      ],
-      "pct": 1.7,
-      "salary_sample_size": 2,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 1,
-          "pct": 50
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 1,
-          "pct": 50
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
-          "count": 0,
-          "pct": 0
-        }
-      ]
-    },
-    {
-      "label": "GCP / FastAPI",
-      "top_techs": [
-        "GCP",
-        "FastAPI"
-      ],
-      "pct": 1.3,
-      "salary_sample_size": 2,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
           "count": 2,
-          "pct": 100
+          "pct": 16.7
+        },
+        {
+          "band": "$100k-$150k",
+          "count": 2,
+          "pct": 16.7
+        },
+        {
+          "band": "$150k-$200k",
+          "count": 2,
+          "pct": 16.7
+        },
+        {
+          "band": "$200k+",
+          "count": 6,
+          "pct": 50
         }
       ]
     },
@@ -199,100 +104,7 @@
         "Next.js",
         "Node.js"
       ],
-      "pct": 1.3,
-      "salary_sample_size": 2,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 2,
-          "pct": 100
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
-          "count": 0,
-          "pct": 0
-        }
-      ]
-    },
-    {
-      "label": "iOS / SwiftUI",
-      "top_techs": [
-        "iOS",
-        "SwiftUI"
-      ],
-      "pct": 1.3,
-      "salary_sample_size": 0,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
-          "count": 0,
-          "pct": 0
-        }
-      ]
-    },
-    {
-      "label": "Docker / Azure",
-      "top_techs": [
-        "Docker",
-        "Azure"
-      ],
-      "pct": 0.8,
-      "salary_sample_size": 0,
-      "salary_ranges": [
-        {
-          "band": "<$100k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$150k-$200k",
-          "count": 0,
-          "pct": 0
-        },
-        {
-          "band": "$200k+",
-          "count": 0,
-          "pct": 0
-        }
-      ]
-    },
-    {
-      "label": "PyTorch / Git",
-      "top_techs": [
-        "PyTorch",
-        "Git"
-      ],
-      "pct": 0.8,
+      "pct": 2.5,
       "salary_sample_size": 1,
       "salary_ranges": [
         {
@@ -302,8 +114,8 @@
         },
         {
           "band": "$100k-$150k",
-          "count": 1,
-          "pct": 100
+          "count": 0,
+          "pct": 0
         },
         {
           "band": "$150k-$200k",
@@ -312,19 +124,19 @@
         },
         {
           "band": "$200k+",
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 100
         }
       ]
     },
     {
-      "label": "SQL / Snowflake",
+      "label": "Terraform / Docker",
       "top_techs": [
-        "SQL",
-        "Snowflake"
+        "Terraform",
+        "Docker"
       ],
-      "pct": 0.8,
-      "salary_sample_size": 0,
+      "pct": 1.3,
+      "salary_sample_size": 1,
       "salary_ranges": [
         {
           "band": "<$100k",
@@ -343,18 +155,18 @@
         },
         {
           "band": "$200k+",
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 100
         }
       ]
     },
     {
-      "label": "React Native / GraphQL",
+      "label": "GraphQL / SQL",
       "top_techs": [
-        "React Native",
-        "GraphQL"
+        "GraphQL",
+        "SQL"
       ],
-      "pct": 0.8,
+      "pct": 1.3,
       "salary_sample_size": 2,
       "salary_ranges": [
         {
@@ -383,93 +195,13 @@
   "top_associations": [
     {
       "antecedent": [
-        "GitHub Actions"
+        "Phoenix"
       ],
       "consequent": [
-        "Grafana"
+        "GraphQL"
       ],
       "confidence": 1,
-      "lift": 20
-    },
-    {
-      "antecedent": [
-        "Prometheus"
-      ],
-      "consequent": [
-        "GitHub Actions"
-      ],
-      "confidence": 1,
-      "lift": 20
-    },
-    {
-      "antecedent": [
-        "Prometheus"
-      ],
-      "consequent": [
-        "Grafana"
-      ],
-      "confidence": 1,
-      "lift": 20
-    },
-    {
-      "antecedent": [
-        "SwiftUI"
-      ],
-      "consequent": [
-        "iOS"
-      ],
-      "confidence": 1,
-      "lift": 16
-    },
-    {
-      "antecedent": [
-        "OpenTelemetry"
-      ],
-      "consequent": [
-        "Terraform"
-      ],
-      "confidence": 1,
-      "lift": 6.67
-    },
-    {
-      "antecedent": [
-        "Azure"
-      ],
-      "consequent": [
-        "GCP"
-      ],
-      "confidence": 0.75,
-      "lift": 5
-    },
-    {
-      "antecedent": [
-        "Prometheus"
-      ],
-      "consequent": [
-        "Kubernetes"
-      ],
-      "confidence": 1,
-      "lift": 4.21
-    },
-    {
-      "antecedent": [
-        "OpenTelemetry"
-      ],
-      "consequent": [
-        "Kubernetes"
-      ],
-      "confidence": 1,
-      "lift": 4.21
-    },
-    {
-      "antecedent": [
-        "Prometheus"
-      ],
-      "consequent": [
-        "AWS"
-      ],
-      "confidence": 1,
-      "lift": 3.33
+      "lift": 9.5
     },
     {
       "antecedent": [
@@ -478,53 +210,133 @@
       "consequent": [
         "GCP"
       ],
+      "confidence": 0.75,
+      "lift": 5.34
+    },
+    {
+      "antecedent": [
+        "Kafka"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "confidence": 1,
+      "lift": 4.75
+    },
+    {
+      "antecedent": [
+        "Redis"
+      ],
+      "consequent": [
+        "Terraform"
+      ],
+      "confidence": 0.667,
+      "lift": 4.75
+    },
+    {
+      "antecedent": [
+        "PyTorch"
+      ],
+      "consequent": [
+        "Terraform"
+      ],
+      "confidence": 0.667,
+      "lift": 4.75
+    },
+    {
+      "antecedent": [
+        "Git"
+      ],
+      "consequent": [
+        "Linux"
+      ],
       "confidence": 0.5,
-      "lift": 3.33
+      "lift": 4.75
+    },
+    {
+      "antecedent": [
+        "Prisma"
+      ],
+      "consequent": [
+        "Next.js"
+      ],
+      "confidence": 1,
+      "lift": 4.38
+    },
+    {
+      "antecedent": [
+        "SQL"
+      ],
+      "consequent": [
+        "GraphQL"
+      ],
+      "confidence": 0.4,
+      "lift": 3.8
+    },
+    {
+      "antecedent": [
+        "Terraform"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "confidence": 0.75,
+      "lift": 3.56
+    },
+    {
+      "antecedent": [
+        "Redis"
+      ],
+      "consequent": [
+        "Kubernetes"
+      ],
+      "confidence": 0.667,
+      "lift": 3.17
     }
   ],
   "momentum_summary": {
     "top_rising": [
       {
         "tech": "Braintrust",
-        "slope_pct": 45
+        "slope_pct": 33.6
       },
       {
         "tech": "Istio",
-        "slope_pct": 45
+        "slope_pct": 33.6
       },
       {
         "tech": "mypy",
-        "slope_pct": 40
+        "slope_pct": 29.4
       },
       {
         "tech": "pytest",
-        "slope_pct": 40
+        "slope_pct": 29.4
       },
       {
         "tech": "Ruff",
-        "slope_pct": 40
+        "slope_pct": 29.4
       }
     ],
     "top_declining": [
       {
         "tech": "Godot",
-        "slope_pct": -50
+        "slope_pct": -46.2
       },
       {
         "tech": "Hotwire Turbo",
-        "slope_pct": -41.4
+        "slope_pct": -39
       },
       {
         "tech": "Flink",
-        "slope_pct": -41.1
-      },
-      {
-        "tech": "Cassandra",
-        "slope_pct": -41.1
+        "slope_pct": -38.7
       },
       {
         "tech": "SciPy",
-        "slope_pct": -40
+        "slope_pct": -37.8
+      },
+      {
+        "tech": "Hetzner",
+        "slope_pct": -37.8
       }
     ]
   }

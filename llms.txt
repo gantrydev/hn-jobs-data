@@ -2,16 +2,16 @@
 
 > Monthly tech-hiring trends mined from Hacker News "Who is hiring?" threads. Every job posting is classified (role, technologies, experience level, remote policy, compensation) and aggregated per month. All data is served as JSON; this file indexes it for LLMs.
 
-Latest run: 2026-12-04 — 158 jobs analyzed. Generated 2026-12-04T07:03:43.071Z.
+Latest run: 2026-12-28 — 224 jobs analyzed. Generated 2026-12-28T20:37:33.425Z.
 
 ## Latest snapshot
 
-- Jobs analyzed: 158
-- Top technologies: React (19%), PostgreSQL (15.8%), AWS (12%), Kubernetes (8.9%), Node.js (8.2%), Next.js (8.2%), Linux (7.6%), Terraform (5.7%)
-- Top roles: Software Engineer (22.8%), Other (18.4%), Full Stack Engineer (12%), Senior Software Engineer (10.8%), AI Engineer (10.1%), DevOps / SRE (6.3%)
-- Fully remote: 43%
-- Salary mentioned: 32.3%
-- AI/ML mentioned: 67.1%
+- Jobs analyzed: 224
+- Top technologies: React (17.9%), PostgreSQL (16.1%), AWS (11.6%), Node.js (7.6%), Kubernetes (7.1%), Linux (7.1%), Next.js (6.7%), Terraform (5.8%)
+- Top roles: Other (20.5%), Software Engineer (19.6%), Full Stack Engineer (12.5%), Senior Software Engineer (9.4%), AI Engineer (8%), DevOps / SRE (7.6%)
+- Fully remote: 43.3%
+- Salary mentioned: 37.5%
+- AI/ML mentioned: 67.9%
 
 ## Index files
 
@@ -25,6 +25,7 @@ Latest run: 2026-12-04 — 158 jobs analyzed. Generated 2026-12-04T07:03:43.071Z
 
 Each run exposes `raw.json` (original postings), `classified.json` (per-job labels), and `analysis.json` (aggregated metrics).
 
+- [2026-12-28](/runs/2026-12-28/analysis.json): 224 jobs — Ask HN: Who is hiring? (December 2026)
 - [2026-12-04](/runs/2026-12-04/analysis.json): 158 jobs — Ask HN: Who is hiring? (December 2026)
 - [2026-11-28](/runs/2026-11-28/analysis.json): 237 jobs — Ask HN: Who is hiring? (November 2026)
 - [2026-10-28](/runs/2026-10-28/analysis.json): 263 jobs — Ask HN: Who is hiring? (October 2026)

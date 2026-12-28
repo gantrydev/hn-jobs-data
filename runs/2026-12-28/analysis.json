@@ -1,0 +1,773 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-28",
+  "run_id": "2026-12-28-refresh",
+  "job_count": 224,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "count": 59,
+      "pct": 26.3
+    },
+    {
+      "name": "Python",
+      "count": 57,
+      "pct": 25.4
+    },
+    {
+      "name": "Go",
+      "count": 14,
+      "pct": 6.3
+    },
+    {
+      "name": "Rust",
+      "count": 12,
+      "pct": 5.4
+    },
+    {
+      "name": "C++",
+      "count": 7,
+      "pct": 3.1
+    },
+    {
+      "name": "JavaScript",
+      "count": 7,
+      "pct": 3.1
+    },
+    {
+      "name": "Java",
+      "count": 6,
+      "pct": 2.7
+    },
+    {
+      "name": "Ruby",
+      "count": 6,
+      "pct": 2.7
+    },
+    {
+      "name": "C#",
+      "count": 6,
+      "pct": 2.7
+    },
+    {
+      "name": "Swift",
+      "count": 4,
+      "pct": 1.8
+    },
+    {
+      "name": "Elixir",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "C",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Kotlin",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Scala",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Bash",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "MATLAB",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "R",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "PHP",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "OCaml",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Haskell",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "F#",
+      "count": 1,
+      "pct": 0.4
+    }
+  ],
+  "technologies": [
+    {
+      "name": "React",
+      "count": 40,
+      "pct": 17.9
+    },
+    {
+      "name": "PostgreSQL",
+      "count": 36,
+      "pct": 16.1
+    },
+    {
+      "name": "AWS",
+      "count": 26,
+      "pct": 11.6
+    },
+    {
+      "name": "Node.js",
+      "count": 17,
+      "pct": 7.6
+    },
+    {
+      "name": "Kubernetes",
+      "count": 16,
+      "pct": 7.1
+    },
+    {
+      "name": "Linux",
+      "count": 16,
+      "pct": 7.1
+    },
+    {
+      "name": "Next.js",
+      "count": 15,
+      "pct": 6.7
+    },
+    {
+      "name": "Terraform",
+      "count": 13,
+      "pct": 5.8
+    },
+    {
+      "name": "MCP",
+      "count": 12,
+      "pct": 5.4
+    },
+    {
+      "name": "GCP",
+      "count": 10,
+      "pct": 4.5
+    },
+    {
+      "name": "SQL",
+      "count": 9,
+      "pct": 4
+    },
+    {
+      "name": "Docker",
+      "count": 7,
+      "pct": 3.1
+    },
+    {
+      "name": "React Native",
+      "count": 6,
+      "pct": 2.7
+    },
+    {
+      "name": "Claude Code",
+      "count": 6,
+      "pct": 2.7
+    },
+    {
+      "name": ".NET",
+      "count": 6,
+      "pct": 2.7
+    },
+    {
+      "name": "Azure",
+      "count": 6,
+      "pct": 2.7
+    },
+    {
+      "name": "GraphQL",
+      "count": 5,
+      "pct": 2.2
+    },
+    {
+      "name": "Supabase",
+      "count": 5,
+      "pct": 2.2
+    },
+    {
+      "name": "Rails",
+      "count": 5,
+      "pct": 2.2
+    },
+    {
+      "name": "Snowflake",
+      "count": 4,
+      "pct": 1.8
+    },
+    {
+      "name": "iOS",
+      "count": 4,
+      "pct": 1.8
+    },
+    {
+      "name": "Git",
+      "count": 4,
+      "pct": 1.8
+    },
+    {
+      "name": "Kafka",
+      "count": 4,
+      "pct": 1.8
+    },
+    {
+      "name": "Django",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Playwright",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Cursor",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Vercel",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Cloudflare Workers",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Android",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Redis",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "AWS Lambda",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Express",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "PyTorch",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "FastAPI",
+      "count": 3,
+      "pct": 1.3
+    },
+    {
+      "name": "Phoenix",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "LangGraph",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Databricks",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Hotwire",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Electron",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Prisma",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Spring",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Temporal",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "MongoDB",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Neo4j",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "OpenTelemetry",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Codex",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Sidekiq",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Vitest",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Vue",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "HTMX",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Angular",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Hono",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "PlanetScale",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Drizzle",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "CloudFormation",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "SwiftUI",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "UIKit",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Mapbox",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Expo",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "dbt",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "CMake",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "OpenGL",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "CUDA",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Boost",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Jenkins",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "eBPF",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "WebGPU",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "WebAssembly",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "SQLite",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "WireGuard",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "NumPy",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "pgvector",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Hugging Face",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Pandas",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Polars",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "MLflow",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Redux",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "SQS",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "DynamoDB",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "GitHub Actions",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Helm",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "D3.js",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "PostGIS",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Stimulus",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Alpine.js",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "DigitalOcean",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "React Router",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "LangChain",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "WebRTC",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Three.js",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Clerk",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "AWS EKS",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Sentry",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Unreal Engine",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Unity",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Cassandra",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Spark",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "ClickHouse",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "S3",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "TensorFlow",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Hugging Face Transformers",
+      "count": 1,
+      "pct": 0.4
+    }
+  ],
+  "roles": [
+    {
+      "name": "Other",
+      "count": 46,
+      "pct": 20.5
+    },
+    {
+      "name": "Software Engineer",
+      "count": 44,
+      "pct": 19.6
+    },
+    {
+      "name": "Full Stack Engineer",
+      "count": 28,
+      "pct": 12.5
+    },
+    {
+      "name": "Senior Software Engineer",
+      "count": 21,
+      "pct": 9.4
+    },
+    {
+      "name": "AI Engineer",
+      "count": 18,
+      "pct": 8
+    },
+    {
+      "name": "DevOps / SRE",
+      "count": 17,
+      "pct": 7.6
+    },
+    {
+      "name": "Backend Engineer",
+      "count": 11,
+      "pct": 4.9
+    },
+    {
+      "name": "Engineering Manager",
+      "count": 10,
+      "pct": 4.5
+    },
+    {
+      "name": "Staff Engineer",
+      "count": 9,
+      "pct": 4
+    },
+    {
+      "name": "ML Engineer",
+      "count": 8,
+      "pct": 3.6
+    },
+    {
+      "name": "Product Manager",
+      "count": 5,
+      "pct": 2.2
+    },
+    {
+      "name": "Mobile Engineer",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Data Engineer",
+      "count": 2,
+      "pct": 0.9
+    },
+    {
+      "name": "Principal Engineer",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Data Scientist",
+      "count": 1,
+      "pct": 0.4
+    },
+    {
+      "name": "Designer",
+      "count": 1,
+      "pct": 0.4
+    }
+  ],
+  "compensation": {
+    "salary_mentioned_count": 84,
+    "salary_mentioned_pct": 37.5,
+    "ranges": [
+      {
+        "band": "$200k+",
+        "count": 37
+      },
+      {
+        "band": "$100k-$150k",
+        "count": 17
+      },
+      {
+        "band": "$150k-$200k",
+        "count": 16
+      },
+      {
+        "band": "<$100k",
+        "count": 14
+      }
+    ],
+    "equity_mentioned_count": 61,
+    "equity_mentioned_pct": 27.2
+  },
+  "remote": {
+    "fully_remote": {
+      "count": 97,
+      "pct": 43.3
+    },
+    "hybrid": {
+      "count": 50,
+      "pct": 22.3
+    },
+    "onsite_only": {
+      "count": 64,
+      "pct": 28.6
+    },
+    "not_mentioned": {
+      "count": 13,
+      "pct": 5.8
+    }
+  },
+  "experience_levels": [
+    {
+      "level": "Not specified",
+      "count": 107,
+      "pct": 47.8
+    },
+    {
+      "level": "Senior",
+      "count": 96,
+      "pct": 42.9
+    },
+    {
+      "level": "Mid",
+      "count": 14,
+      "pct": 6.3
+    },
+    {
+      "level": "Junior",
+      "count": 7,
+      "pct": 3.1
+    }
+  ],
+  "ai_ml_mentioned_pct": 67.9,
+  "generated_at": "2026-12-28T20:37:33.425Z",
+  "classification": {
+    "model": "openai/gpt-6-luna",
+    "taxonomy_version": "2026-10-31",
+    "prompt_version": "2026-10-31"
+  }
+}

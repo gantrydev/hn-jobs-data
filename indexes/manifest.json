@@ -2,6 +2,13 @@
   "schema_version": "1.0",
   "runs": [
     {
+      "run_id": "2026-12-28-refresh",
+      "date": "2026-12-28",
+      "type": "refresh",
+      "job_count": 224,
+      "thread_title": "Ask HN: Who is hiring? (December 2026)"
+    },
+    {
       "run_id": "2026-12-04-main",
       "date": "2026-12-04",
       "type": "main",
@@ -149,6 +156,6 @@
       "thread_title": "Ask HN: Who is hiring? (January 2026)"
     }
   ],
-  "latest_run_id": "2026-12-04-main",
-  "updated_at": "2026-12-04T07:03:43.076Z"
+  "latest_run_id": "2026-12-28-refresh",
+  "updated_at": "2026-12-28T20:37:33.431Z"
 }

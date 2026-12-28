@@ -233,25 +233,25 @@
       "ai_ml_mentioned_pct": 66.7
     },
     {
-      "date": "2026-12-04",
-      "job_count": 158,
+      "date": "2026-12-28",
+      "job_count": 224,
       "top_techs": [
         "React",
         "PostgreSQL",
         "AWS",
-        "Kubernetes",
-        "Node.js"
+        "Node.js",
+        "Kubernetes"
       ],
       "top_roles": [
-        "Software Engineer",
         "Other",
+        "Software Engineer",
         "Full Stack Engineer",
         "Senior Software Engineer",
         "AI Engineer"
       ],
-      "remote_pct": 43,
-      "salary_mentioned_pct": 32.3,
-      "ai_ml_mentioned_pct": 67.1
+      "remote_pct": 43.3,
+      "salary_mentioned_pct": 37.5,
+      "ai_ml_mentioned_pct": 67.9
     }
   ]
 }

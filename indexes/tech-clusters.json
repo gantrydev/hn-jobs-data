@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T07:03:57.028Z",
-  "total_jobs": 28,
-  "k": 4,
+  "generated_at": "2026-12-28T20:37:47.530Z",
+  "total_jobs": 39,
+  "k": 7,
   "clusters": [
     {
       "id": 0,
@@ -10,59 +10,99 @@
       "top_techs": [
         "React",
         "PostgreSQL",
-        "AWS",
-        "Kubernetes",
-        "GCP"
+        "AWS"
       ],
       "top_roles": [
+        "Software Engineer",
         "Full Stack Engineer",
-        "Senior Software Engineer",
-        "Software Engineer"
+        "Senior Software Engineer"
       ],
-      "size": 24,
-      "pct": 15.2,
+      "size": 28,
+      "pct": 12.5,
       "avg_salary_mentioned": 50,
-      "salary_sample_size": 12,
+      "salary_sample_size": 14,
       "salary_ranges": [
         {
           "band": "<$100k",
           "count": 2,
-          "pct": 16.7
+          "pct": 14.3
         },
         {
           "band": "$100k-$150k",
           "count": 2,
-          "pct": 16.7
+          "pct": 14.3
         },
         {
           "band": "$150k-$200k",
-          "count": 2,
-          "pct": 16.7
+          "count": 4,
+          "pct": 28.6
         },
         {
           "band": "$200k+",
           "count": 6,
-          "pct": 50
+          "pct": 42.9
         }
       ],
-      "avg_remote_pct": 42,
-      "avg_ai_ml_pct": 75
+      "avg_remote_pct": 50,
+      "avg_ai_ml_pct": 71
     },
     {
       "id": 1,
-      "label": "Next.js / Node.js",
+      "label": "Kubernetes / Terraform / GCP",
       "top_techs": [
-        "Next.js",
-        "Node.js"
+        "Kubernetes",
+        "Terraform",
+        "GCP"
+      ],
+      "top_roles": [
+        "Software Engineer",
+        "DevOps / SRE",
+        "Staff Engineer"
+      ],
+      "size": 9,
+      "pct": 4,
+      "avg_salary_mentioned": 56,
+      "salary_sample_size": 5,
+      "salary_ranges": [
+        {
+          "band": "<$100k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$100k-$150k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$150k-$200k",
+          "count": 1,
+          "pct": 20
+        },
+        {
+          "band": "$200k+",
+          "count": 4,
+          "pct": 80
+        }
+      ],
+      "avg_remote_pct": 22,
+      "avg_ai_ml_pct": 100
+    },
+    {
+      "id": 2,
+      "label": "Node.js / Next.js",
+      "top_techs": [
+        "Node.js",
+        "Next.js"
       ],
       "top_roles": [
         "Full Stack Engineer",
         "Software Engineer",
         "Senior Software Engineer"
       ],
-      "size": 4,
-      "pct": 2.5,
-      "avg_salary_mentioned": 25,
+      "size": 5,
+      "pct": 2.2,
+      "avg_salary_mentioned": 20,
       "salary_sample_size": 1,
       "salary_ranges": [
         {
@@ -90,18 +130,98 @@
       "avg_ai_ml_pct": 100
     },
     {
-      "id": 2,
-      "label": "Terraform / Docker",
+      "id": 3,
+      "label": "MCP / Claude Code",
       "top_techs": [
-        "Terraform",
-        "Docker"
+        "MCP",
+        "Claude Code"
       ],
       "top_roles": [
-        "Senior Software Engineer",
+        "AI Engineer",
+        "DevOps / SRE"
+      ],
+      "size": 3,
+      "pct": 1.3,
+      "avg_salary_mentioned": 100,
+      "salary_sample_size": 3,
+      "salary_ranges": [
+        {
+          "band": "<$100k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$100k-$150k",
+          "count": 2,
+          "pct": 66.7
+        },
+        {
+          "band": "$150k-$200k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$200k+",
+          "count": 1,
+          "pct": 33.3
+        }
+      ],
+      "avg_remote_pct": 33,
+      "avg_ai_ml_pct": 100
+    },
+    {
+      "id": 4,
+      "label": "SQL / Azure",
+      "top_techs": [
+        "SQL",
+        "Azure"
+      ],
+      "top_roles": [
+        "Data Engineer",
+        "Staff Engineer"
+      ],
+      "size": 2,
+      "pct": 0.9,
+      "avg_salary_mentioned": 0,
+      "salary_sample_size": 0,
+      "salary_ranges": [
+        {
+          "band": "<$100k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$100k-$150k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$150k-$200k",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "band": "$200k+",
+          "count": 0,
+          "pct": 0
+        }
+      ],
+      "avg_remote_pct": 50,
+      "avg_ai_ml_pct": 50
+    },
+    {
+      "id": 5,
+      "label": "Docker / Git",
+      "top_techs": [
+        "Docker",
+        "Git"
+      ],
+      "top_roles": [
+        "Data Engineer",
         "Full Stack Engineer"
       ],
       "size": 2,
-      "pct": 1.3,
+      "pct": 0.9,
       "avg_salary_mentioned": 50,
       "salary_sample_size": 1,
       "salary_ranges": [
@@ -112,8 +232,8 @@
         },
         {
           "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 100
         },
         {
           "band": "$150k-$200k",
@@ -122,38 +242,38 @@
         },
         {
           "band": "$200k+",
-          "count": 1,
-          "pct": 100
+          "count": 0,
+          "pct": 0
         }
       ],
-      "avg_remote_pct": 50,
-      "avg_ai_ml_pct": 100
+      "avg_remote_pct": 100,
+      "avg_ai_ml_pct": 0
     },
     {
-      "id": 3,
-      "label": "GraphQL / SQL",
+      "id": 6,
+      "label": "Supabase / Vercel",
       "top_techs": [
-        "GraphQL",
-        "SQL"
+        "Supabase",
+        "Vercel"
       ],
       "top_roles": [
-        "Full Stack Engineer",
-        "Software Engineer"
+        "AI Engineer",
+        "Full Stack Engineer"
       ],
       "size": 2,
-      "pct": 1.3,
-      "avg_salary_mentioned": 100,
-      "salary_sample_size": 2,
+      "pct": 0.9,
+      "avg_salary_mentioned": 50,
+      "salary_sample_size": 1,
       "salary_ranges": [
         {
           "band": "<$100k",
-          "count": 1,
-          "pct": 50
+          "count": 0,
+          "pct": 0
         },
         {
           "band": "$100k-$150k",
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 100
         },
         {
           "band": "$150k-$200k",
@@ -162,12 +282,12 @@
         },
         {
           "band": "$200k+",
-          "count": 1,
-          "pct": 50
+          "count": 0,
+          "pct": 0
         }
       ],
       "avg_remote_pct": 0,
-      "avg_ai_ml_pct": 50
+      "avg_ai_ml_pct": 100
     }
   ]
 }
